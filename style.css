@@ -1,0 +1,25 @@
+p{
+    color: rgba(255, 255, 255, 0.884);
+}
+
+/* yorum satırı herhangi bir etkisi yok */
+
+body{
+    background-color: rgba(10, 96, 44, 0.884);
+}
+/* bu bir yorum satırıdır */
+h1{
+    color: rgba(255, 255, 255, 0.884);
+    background-color: rgba(104, 219, 150, 0.884);
+    text-align: center;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+    border:solid 5px rgba(255, 255, 255, 0.884);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50%;
+}
