@@ -1,0 +1,240 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0eee6;
+    color: #493B32;
+}
+
+
+
+header {
+    background-color: #263D32;
+    color: white;
+    padding: 30px 8%;
+    text-align: left;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #C9B99B;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+nav {
+    background-color: #65765B;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    padding: 12px 17px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #263D32;
+}
+
+nav a.active {
+    background-color: #263D32;
+}
+
+
+main {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 30px;
+    background-color: white;
+}
+
+
+.page-intro {
+    padding: 15px 0 25px;
+    border-bottom: 1px solid #C9B99B;
+    margin-bottom: 30px;
+}
+
+.page-number {
+    color: #65765B;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.page-intro h2 {
+    color: #263D32;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+.page-intro p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+}
+
+.photo-caption {
+    color: #777064;
+    font-size: 12px;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+
+.content-section {
+    margin-top: 45px;
+    margin-bottom: 45px;
+}
+
+.content-section h2 {
+    color: #263D32;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.content-section h3 {
+    color: #65765B;
+    font-size: 20px;
+}
+
+.content-section p {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+.intro-text {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #493B32;
+}
+
+
+.info-box {
+    background-color: #f0eee6;
+    border-left: 4px solid #65765B;
+    padding: 22px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.info-box h3 {
+    margin-top: 0;
+    color: #263D32;
+}
+
+.info-box p {
+    line-height: 1.8;
+}
+
+
+.content-link {
+    display: inline-block;
+    background-color: #65765B;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.content-link:hover {
+    background-color: #263D32;
+}
+
+
+.gallery-item {
+    margin-bottom: 35px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.gallery-item p {
+    color: #65765B;
+    font-size: 14px;
+}
+
+
+.source {
+    border-top: 1px solid #C9B99B;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+.source a {
+    color: #65765B;
+}
+
+
+footer {
+    background-color: #263D32;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px;
+}
+
+footer small {
+    color: #C9B99B;
+}
+
+
+
+@media screen and (max-width: 700px) {
+
+    main {
+        width: 94%;
+        padding: 18px;
+        box-sizing: border-box;
+    }
+
+    header {
+        padding: 25px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    
+    .page-intro h2 {
+        font-size: 29px;
+    }
+
+}
