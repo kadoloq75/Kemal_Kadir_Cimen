@@ -1,98 +1,154 @@
 
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Xing Xing | Fotoğraf Galerisi</title>
-    <link rel="icon" type="image/png" href="images/xingxing-vucut.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xing Xing | Galeri</title>
+    <link rel="icon" href="images/xingxing-vucut.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header>
-    <h1>XING XING</h1>
-    <p>TİBET MAKAKLARININ DÜNYASINDAN</p>
-</header>
+<div class="ustbar">
 
-<nav>
-    <a href="index.html">Ana Sayfa</a>
-    <a href="xingxing.html">Xing Xing</a>
-    <a href="tur.html">Tür Hakkında</a>
-    <a href="yasam-alanlari.html">Yaşam Alanları</a>
-    <a href="galeri.html" class="active">Galeri</a>
-</nav>
+    <div class="marka">
+        <img src="images/xingxing-vucut.png" alt="Xing Xing" class="logo">
+        <h1>XING XING</h1>
+        <p>Tibet Makakları</p>
+    </div>
 
-<main>
+    <ul class="menu">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="xingxing.html">Xing Xing</a></li>
+        <li><a href="tur.html">Tür Hakkında</a></li>
+        <li><a href="yasam-alanlari.html">Yaşam Alanları</a></li>
+        <li><a href="galeri.html" class="aktif">Galeri</a></li>
+    </ul>
 
-    <section class="page-intro">
+</div>
 
-        <h2>Doğadan Kareler</h2>
+<div class="icerik">
+
+    <h1>Fotoğraf Galerisi</h1>
+
+    <p>
+        Xing Xing ve Tibet makaklarının
+        dünyasından fotoğraflar.
+    </p>
+
+    <div class="galeri-resmi">
+
+        <img src="images/galeri-1.jpg"
+             alt="Xing Xing portresi">
 
         <p>
-            Xing Xing ve Tibet makaklarının
-            dünyasından fotoğraflar.
+            Xing Xing'in yakın çekim fotoğrafı.
         </p>
-    </section>
 
-    <section class="content-section">
+    </div>
 
-        <h2>Xing Xing ve Yaşamı</h2>
+    <div class="galeri-resmi">
 
-        <div class="gallery-item">
-            <img src="images/galeri-1.jpg"
-                 alt="Xing Xing'in fotoğrafı">
+        <img src="images/galeri-2.jpg"
+             alt="Xing Xing'in günlük yaşamı">
 
-            <p>Xing Xing</p>
+        <p>
+            Xing Xing'in günlük yaşamından bir görüntü.
+        </p>
+
+    </div>
+
+    <h2>Tibet Makaklarından Kareler</h2>
+
+    <div class="galeri-resmi">
+
+        <img src="images/galeri-3.jpg"
+             alt="Doğal ortamda Tibet makağı">
+
+        <p>
+            Doğal ortamında bir Tibet makağı.
+        </p>
+
+    </div>
+
+    <div class="galeri-resmi">
+
+        <img src="images/galeri-4.jpg"
+             alt="Bir grup Tibet makağı">
+
+        <p>
+            Birlikte yaşayan Tibet makakları.
+        </p>
+
+    </div>
+
+    <div class="makale">
+
+        <h2>Xing Xing'i Videoda İzleyin</h2>
+
+        <p>
+            Xing Xing'in görüntülerini izleyerek
+            onun günlük yaşamına yakından bakın.
+        </p>
+
+        <div class="video">
+
+            <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/FWpiW-_Kk2k?si=dQ_wiGuouZjMwrP5"
+            title="Xing Xing YouTube Videosu"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+
         </div>
 
-        <div class="gallery-item">
-            <img src="images/galeri-2.jpg"
-                 alt="Xing Xing'in günlük yaşamı">
+    </div>
 
-            <p>Xing Xing – Günlük yaşamından</p>
-        </div>
+    <div class="geri-bildirim">
 
-        <h2>Tibet Makakları</h2>
+        <h2>Geribildirimde Bulunun</h2>
 
-        <div class="gallery-item">
-            <img src="images/galeri-3.jpg"
-                 alt="Tibet makağı">
+        <p>
+            Web sitemiz hakkındaki düşüncelerinizi
+            ve önerilerinizi bizimle paylaşabilirsiniz.
+        </p>
 
-            <p>Xing Xing – Büyükanne ye ile</p>
-        </div>
+        <form action="tesekkurler.html" method="get">
 
-        <div class="gallery-item">
-            <img src="images/galeri-4.jpg"
-                 alt="Bir grup Tibet makağı">
+            <p>Adınız:</p>
 
-            <p>Xing Xing – Günlük yaşamından</p>
-        </div>
+            <input type="text"
+                   name="ad"
+                   placeholder="Adınızı yazınız">
 
-        <div class="gallery-item">
-            <img src="images/galeri-5.jpg"
-                 alt="Tibet makağının yakın çekimi">
+            <p>E-posta adresiniz:</p>
 
-            <p>Xing Xing – Yakın çekim</p>
-        </div>
+            <input type="text"
+                   name="eposta"
+                   placeholder="E-posta adresinizi yazınız">
 
-        <div class="gallery-item">
-            <img src="images/galeri-6.jpg"
-                 alt="Tibet makaklarının doğal yaşamı">
+            <p>Mesajınız:</p>
 
-            <p>Xing Xing – şapkasıyla</p>
-        </div>
+            <textarea name="mesaj"
+                      rows="5"
+                      placeholder="Görüş ve önerilerinizi yazınız..."></textarea>
 
-    </section>
+            <p>
+                <button type="submit">Gönder</button>
+            </p>
 
-    
-</main>
+        </form>
+
+    </div>
+
+</div>
 
 <footer>
     <p>XING XING | TİBET MAKAKLARI</p>
+    <small>Doğanın içinden bir hikâye</small>
 </footer>
 
 </body>
 </html>
-
